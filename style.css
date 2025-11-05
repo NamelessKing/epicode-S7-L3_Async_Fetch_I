@@ -1,0 +1,15 @@
+/* Personalizza qui il CSS se necessario */
+
+/* Migliora la visualizzazione del carrello laterale */
+#cart-section {
+  min-width: 220px;
+  max-width: 350px;
+}
+
+@media (max-width: 991.98px) {
+  #cart-section {
+    position: static !important;
+    margin-top: 2rem;
+    max-width: 100%;
+  }
+}
